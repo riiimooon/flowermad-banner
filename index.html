@@ -3,51 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FlowerMad - Christmas</title>
-<style>html,body{margin:0;padding:0;overflow:hidden;background:#fdf8f5}.bn{min-height:100vh}</style>
+<title>FlowerMad - Merry Christmas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>html,body{margin:0;padding:0;overflow:hidden;background:#160d11}</style>
 </head>
 <body>
 <style>
-.bn{--ink:#191919;--fx:#ec247e;position:relative;display:flex;align-items:stretch;width:100%;box-sizing:border-box;background:#fdf8f5;color:var(--ink);font-family:"DM Sans",system-ui,"Segoe UI",Roboto,Arial,sans-serif;overflow:hidden}
-.bn *{box-sizing:border-box}
-.bn-t{flex:0 0 54%;display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,4vw,60px) clamp(22px,4.4vw,64px);position:relative;z-index:3}
-.bn-e{margin:0 0 18px;font-size:11px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:#191919;opacity:.55}
-.bn-h{margin:0;font-size:clamp(38px,4.9vw,62px);font-weight:800;line-height:.95;letter-spacing:-.035em}
-.bn-s{margin:18px 0 0;font-size:clamp(14px,1.2vw,16.5px);line-height:1.65;color:#191919;opacity:.72;max-width:360px}
-.bn-b{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:16px 32px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;width:fit-content;transition:background .3s ease,transform .3s ease}
-.bn-b:hover{background:var(--fx);transform:translateY(-1px)}
-.bn-n{margin:16px 0 0;font-size:12.5px;color:#191919;opacity:.55}
-.bn-p{flex:1 1 46%;position:relative;min-width:0;overflow:hidden}
-.bn-p img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.bn-p::after{content:"";position:absolute;inset:0;box-shadow:inset 40px 0 60px -30px rgba(0,0,0,.12)}
-.bn-sn{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
-.bn-sn i{position:absolute;inset:-25% -15%;background-repeat:repeat}
-.bn-sn .a{background-image:radial-gradient(circle,rgba(255,255,255,.9) 0 1.2px,transparent 1.9px);background-size:92px 108px;opacity:.75;animation:sA 17s linear infinite}
-.bn-sn .b{background-image:radial-gradient(circle,rgba(255,255,255,.95) 0 1.8px,transparent 2.6px);background-size:130px 152px;opacity:.8;animation:sB 24s linear infinite}
-.bn-sn .c{background-image:radial-gradient(circle,#fff 0 2.3px,transparent 3.2px);background-size:172px 196px;opacity:.85;animation:sC 32s linear infinite}
-@keyframes sA{to{background-position:0 108px}}
-@keyframes sB{to{background-position:0 152px}}
-@keyframes sC{to{background-position:0 196px}}
+.xm{position:relative;width:100%;min-height:100vh;overflow:hidden;background:#160d11;font-family:"DM Sans",system-ui,sans-serif;color:#fdf6ee;display:flex;align-items:center}
+.xm *{box-sizing:border-box}
+.xm-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 40%}
+.xm-gr{position:absolute;inset:0;background:
+ linear-gradient(96deg,rgba(20,10,15,.94) 0%,rgba(20,10,15,.86) 26%,rgba(20,10,15,.45) 48%,rgba(20,10,15,.08) 68%,rgba(20,10,15,0) 80%),
+ radial-gradient(70% 100% at 100% 100%,rgba(120,20,40,.3) 0%,rgba(120,20,40,0) 60%),
+ linear-gradient(270deg,rgba(20,10,15,.62) 0%,rgba(20,10,15,.18) 16%,rgba(20,10,15,0) 30%)}
+.xm-in{position:relative;z-index:4;width:100%;max-width:1240px;margin:0 auto;padding:clamp(24px,3.2vw,48px) clamp(22px,4.6vw,68px)}
+.xm-e{margin:0 0 20px;font-size:11.5px;font-weight:500;letter-spacing:.42em;text-transform:uppercase;color:#e8c88f}
+.xm-h{margin:0;font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:clamp(44px,5.6vw,76px);line-height:.98;letter-spacing:-.01em;color:#fff8f0;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.xm-h em{font-style:italic;font-weight:600;color:#f4d7a6}
+.xm-r{width:52px;height:1px;background:linear-gradient(90deg,#e8c88f,rgba(232,200,143,0));margin:24px 0 0}
+.xm-s{margin:18px 0 0;font-size:clamp(14px,1.15vw,16.5px);line-height:1.7;color:#f0e2d6;opacity:.88;max-width:390px}
+.xm-a{display:inline-flex;align-items:center;gap:11px;margin-top:30px;padding:17px 34px;border-radius:999px;background:#f4d7a6;color:#1c1013;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:background .3s ease,transform .3s ease}
+.xm-a:hover{background:#fff8f0;transform:translateY(-1px)}
+.xm-a span{font-size:15px;line-height:1}
+.xm-n{margin:18px 0 0;font-size:12px;letter-spacing:.04em;color:#e9d9cb;opacity:.66}
+.xm-sn{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}
+.xm-sn i{position:absolute;inset:-25% -15%;background-repeat:repeat}
+.xm-sn .a{background-image:radial-gradient(circle,rgba(255,255,255,.85) 0 1.3px,transparent 2px);background-size:94px 110px;opacity:.6;animation:sA 18s linear infinite}
+.xm-sn .b{background-image:radial-gradient(circle,rgba(255,255,255,.95) 0 1.9px,transparent 2.7px);background-size:134px 156px;opacity:.7;animation:sB 25s linear infinite}
+.xm-sn .c{background-image:radial-gradient(circle,#fff 0 2.4px,transparent 3.3px);background-size:178px 202px;opacity:.8;animation:sC 33s linear infinite}
+@keyframes sA{to{background-position:0 110px}}
+@keyframes sB{to{background-position:0 156px}}
+@keyframes sC{to{background-position:0 202px}}
 @media(max-width:840px){
-.bn{flex-direction:column}
-.bn-t{flex:1 1 auto;order:2;padding:34px 22px 30px}
-.bn-p{flex:none;order:1;height:300px}
-.bn-p::after{box-shadow:none;background:linear-gradient(180deg,rgba(253,248,245,0) 55%,#fdf8f5 100%)}
-.bn-h{font-size:clamp(36px,10vw,46px)}
-.bn-s{font-size:15px;max-width:none}
+.xm{align-items:flex-end}
+.xm-bg{object-position:60% 30%}
+.xm-gr{background:linear-gradient(180deg,rgba(20,10,15,.1) 0%,rgba(20,10,15,.55) 42%,rgba(20,10,15,.93) 72%,#160d11 100%)}
+.xm-in{padding:26px 22px 30px}
+.xm-h{font-size:clamp(40px,11vw,52px)}
+.xm-s{font-size:15px;max-width:none}
+.xm-a{padding:15px 28px;margin-top:24px}
 }
-@media(prefers-reduced-motion:reduce){.bn-sn{display:none}}
+@media(prefers-reduced-motion:reduce){.xm-sn{display:none}}
 </style>
-<div class="bn">
-<div class="bn-sn" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i></div>
-<div class="bn-t">
-<p class="bn-e">Christmas 2026</p>
-<h1 class="bn-h">Merry<br>Christmas</h1>
-<p class="bn-s">Poinsettias, wreaths and hand-tied Christmas flowers for the season.</p>
-<a class="bn-b" href="https://www.flowermad.com/products/new-year">Shop Christmas</a>
-<p class="bn-n">Delivery daily from 11 AM to 10 PM</p>
-</div>
-<div class="bn-p"><img src="https://d2j6dbq0eux0bg.cloudfront.net/images/14969688/products/714709792/5419601770.jpg" alt="Christmas poinsettia"></div>
-</div>
-</body>
-</html>
+<div class="xm">
+<img class="xm-bg" src="https://d2j6dbq0eux0bg.cloudfront.net/images/14969688/products/714709792/5419601770.jpg" alt="Christmas poinsettia">
+<div class="xm-gr"></div>
+<div class="xm-sn" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i></div>
+<div class="xm-in">
+<p class="xm-e">Christmas 2026</p>
+<h1 class="xm-h">Merry<br><em>Christmas</em></h1>
+<div class="xm-r"></div>
