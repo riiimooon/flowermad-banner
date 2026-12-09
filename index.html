@@ -3,61 +3,135 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FlowerMad - Merry Christmas</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<title>FlowerMad | Merry Christmas</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
-<style>html,body{margin:0;padding:0;overflow:hidden;background:#160d11}</style>
+<style>html,body{margin:0;padding:0;overflow:hidden;background:#fdf0ea}</style>
 </head>
 <body>
 <style>
-.xm{position:relative;width:100%;min-height:100vh;overflow:hidden;background:#160d11;font-family:"DM Sans",system-ui,sans-serif;color:#fdf6ee;display:flex;align-items:center}
-.xm *{box-sizing:border-box}
-.xm-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 40%}
-.xm-gr{position:absolute;inset:0;background:
- linear-gradient(96deg,rgba(20,10,15,.94) 0%,rgba(20,10,15,.86) 26%,rgba(20,10,15,.45) 48%,rgba(20,10,15,.08) 68%,rgba(20,10,15,0) 80%),
- radial-gradient(70% 100% at 100% 100%,rgba(120,20,40,.3) 0%,rgba(120,20,40,0) 60%),
- linear-gradient(270deg,rgba(20,10,15,.62) 0%,rgba(20,10,15,.18) 16%,rgba(20,10,15,0) 30%)}
-.xm-in{position:relative;z-index:4;width:100%;max-width:1240px;margin:0 auto;padding:clamp(24px,3.2vw,48px) clamp(22px,4.6vw,68px)}
-.xm-e{margin:0 0 20px;font-size:11.5px;font-weight:500;letter-spacing:.42em;text-transform:uppercase;color:#e8c88f}
-.xm-h{margin:0;font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:clamp(44px,5.6vw,76px);line-height:.98;letter-spacing:-.01em;color:#fff8f0;text-shadow:0 2px 30px rgba(0,0,0,.35)}
-.xm-h em{font-style:italic;font-weight:600;color:#f4d7a6}
-.xm-r{width:52px;height:1px;background:linear-gradient(90deg,#e8c88f,rgba(232,200,143,0));margin:24px 0 0}
-.xm-s{margin:18px 0 0;font-size:clamp(14px,1.15vw,16.5px);line-height:1.7;color:#f0e2d6;opacity:.88;max-width:390px}
-.xm-a{display:inline-flex;align-items:center;gap:11px;margin-top:30px;padding:17px 34px;border-radius:999px;background:#f4d7a6;color:#1c1013;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:background .3s ease,transform .3s ease}
-.xm-a:hover{background:#fff8f0;transform:translateY(-1px)}
-.xm-a span{font-size:15px;line-height:1}
-.xm-n{margin:18px 0 0;font-size:12px;letter-spacing:.04em;color:#e9d9cb;opacity:.66}
-.xm-sn{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}
-.xm-sn i{position:absolute;inset:-25% -15%;background-repeat:repeat}
-.xm-sn .a{background-image:radial-gradient(circle,rgba(255,255,255,.85) 0 1.3px,transparent 2px);background-size:94px 110px;opacity:.6;animation:sA 18s linear infinite}
-.xm-sn .b{background-image:radial-gradient(circle,rgba(255,255,255,.95) 0 1.9px,transparent 2.7px);background-size:134px 156px;opacity:.7;animation:sB 25s linear infinite}
-.xm-sn .c{background-image:radial-gradient(circle,#fff 0 2.4px,transparent 3.3px);background-size:178px 202px;opacity:.8;animation:sC 33s linear infinite}
-@keyframes sA{to{background-position:0 110px}}
-@keyframes sB{to{background-position:0 156px}}
-@keyframes sC{to{background-position:0 202px}}
+.x{position:relative;display:flex;align-items:center;width:100%;min-height:100vh;overflow:hidden;background:linear-gradient(155deg,#fffdfb 0%,#fdf0ea 46%,#f9d9c9 100%);font-family:"DM Sans",system-ui,sans-serif;color:#191919}
+.x *{box-sizing:border-box}
+.x-t{flex:0 0 54%;padding:clamp(24px,3.4vw,52px) clamp(20px,4.4vw,62px);position:relative;z-index:3}
+.x-e{margin:0 0 18px;font-size:11px;font-weight:700;letter-spacing:.4em;text-transform:uppercase;color:#EC247E}
+.x-h{margin:0;font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:clamp(40px,5.4vw,72px);line-height:.96;letter-spacing:-.015em;color:#191919}
+.x-h em{font-style:italic;font-weight:600;color:#EC247E}
+.x-r{width:56px;height:2px;background:#EC247E;opacity:.85;margin:24px 0 0}
+.x-s{margin:18px 0 0;font-size:clamp(14px,1.1vw,16px);line-height:1.7;color:#191919;opacity:.68;max-width:370px}
+.x-a{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:16px 32px;border-radius:999px;background:#191919;color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:background .3s,transform .3s}
+.x-a:hover{background:#EC247E;transform:translateY(-1px)}
+.x-n{margin:16px 0 0;font-size:12px;color:#191919;opacity:.5}
+.x-w{flex:1 1 46%;display:flex;align-items:center;justify-content:center;position:relative;z-index:2;min-width:0;padding-right:clamp(0px,2vw,32px)}
+.x-w svg{width:100%;max-width:430px;height:auto;position:relative;z-index:2}
+.x-y{position:absolute;z-index:3;font-family:"Playfair Display",Georgia,serif;font-size:clamp(22px,2.2vw,30px);letter-spacing:.16em;color:#191919;opacity:.55}
+.x-w::before{content:"";position:absolute;width:76%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.9) 0%,rgba(255,255,255,0) 68%)}
+.x-sn{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden}
+.x-sn i{position:absolute;inset:-25% -15%;background-repeat:repeat}
+.x-sn .a{background-image:radial-gradient(circle,rgba(255,255,255,.95) 0 1.4px,transparent 2.1px);background-size:96px 112px;opacity:.9;animation:sa 19s linear infinite}
+.x-sn .b{background-image:radial-gradient(circle,rgba(255,255,255,1) 0 2px,transparent 2.8px);background-size:138px 160px;opacity:.85;animation:sb 27s linear infinite}
+@keyframes sa{to{background-position:0 112px}}
+@keyframes sb{to{background-position:0 160px}}
 @media(max-width:840px){
-.xm{align-items:flex-end}
-.xm-bg{object-position:60% 30%}
-.xm-gr{background:linear-gradient(180deg,rgba(20,10,15,.1) 0%,rgba(20,10,15,.55) 42%,rgba(20,10,15,.93) 72%,#160d11 100%)}
-.xm-in{padding:26px 22px 30px}
-.xm-h{font-size:clamp(40px,11vw,52px)}
-.xm-s{font-size:15px;max-width:none}
-.xm-a{padding:15px 28px;margin-top:24px}
+.x{flex-direction:column;align-items:stretch;justify-content:center}
+.x-t{flex:none;order:2;padding:26px 22px 30px}
+.x-w{flex:none;order:1;padding:18px 22px 0}
+.x-w svg{max-width:250px}
+.x-h{font-size:clamp(38px,10.5vw,50px)}
+.x-s{font-size:15px;max-width:none}
 }
-@media(prefers-reduced-motion:reduce){.xm-sn{display:none}}
+@media(prefers-reduced-motion:reduce){.x-sn{display:none}}
 </style>
-<div class="xm">
-<img class="xm-bg" src="https://d2j6dbq0eux0bg.cloudfront.net/images/14969688/products/714709792/5419601770.jpg" alt="Christmas poinsettia">
-<div class="xm-gr"></div>
-<div class="xm-sn" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i></div>
-<div class="xm-in">
-<p class="xm-e">Christmas 2026</p>
-<h1 class="xm-h">Merry<br><em>Christmas</em></h1>
-<div class="xm-r"></div>
- <p class="xm-s">Poinsettias, wreaths and hand-tied flowers, wrapped and delivered for the season.</p>
-<a class="xm-a" href="https://www.flowermad.com/products/new-year">Shop Christmas <span>&rarr;</span></a>
-<p class="xm-n">Delivery daily from 11 AM to 10 PM</p>
+<div class="x">
+<div class="x-sn" aria-hidden="true"><i class="a"></i><i class="b"></i></div>
+<div class="x-t">
+<p class="x-e">Christmas 2026</p>
+<h1 class="x-h">Merry<br><em>Christmas</em></h1>
+<div class="x-r"></div>
+<p class="x-s">Poinsettias, wreaths and hand-tied flowers, wrapped and delivered for the season.</p>
+<a class="x-a" href="https://www.flowermad.com/products/new-year">Shop Christmas <span>&#8594;</span></a>
+<p class="x-n">Delivery daily from 11 AM to 10 PM</p>
+</div>
+<div class="x-w"><span class="x-y">2026</span>
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><path id="L" d="M0 0C6-10 6-26 0-36-6-26-6-10 0 0Z"/></defs>
+<circle cx="200" cy="200" r="98" fill="none" stroke="#191919" stroke-opacity=".1"/>
+<use href="#L" transform="translate(200 54) rotate(-9) scale(.86)" fill="#BE1765"/>
+<use href="#L" transform="translate(226 52) rotate(19)" fill="#EC247E"/>
+<use href="#L" transform="translate(250 63) rotate(11) scale(.86)" fill="#EC247E"/>
+<use href="#L" transform="translate(275 70) rotate(39)" fill="#BE1765"/>
+<use href="#L" transform="translate(294 88) rotate(31) scale(.86)" fill="#EC247E"/>
+<use href="#L" transform="translate(315 104) rotate(59)" fill="#EC247E"/>
+<use href="#L" transform="translate(326 127) rotate(51) scale(.86)" fill="#BE1765"/>
+<use href="#L" transform="translate(341 149) rotate(79)" fill="#EC247E"/>
+<use href="#L" transform="translate(344 175) rotate(71) scale(.86)" fill="#EC247E"/>
+<use href="#L" transform="translate(350 200) rotate(99)" fill="#BE1765"/>
+<use href="#L" transform="translate(344 225) rotate(91) scale(.86)" fill="#EC247E"/>
+<use href="#L" transform="translate(341 251) rotate(119)" fill="#EC247E"/>
+<use href="#L" transform="translate(326 273) rotate(111) scale(.86)" fill="#BE1765"/>
+<use href="#L" transform="translate(315 296) rotate(139)" fill="#EC247E"/>
+<use href="#L" transform="translate(294 312) rotate(131) scale(.86)" fill="#EC247E"/>
+<use href="#L" transform="translate(275 330) rotate(159)" fill="#BE1765"/>
+<use href="#L" transform="translate(250 337) rotate(151) scale(.86)" fill="#EC247E"/>
+<use href="#L" transform="translate(226 348) rotate(179)" fill="#EC247E"/>
+<use href="#L" transform="translate(200 346) rotate(171) scale(.86)" fill="#BE1765"/>
+<use href="#L" transform="translate(174 348) rotate(199)" fill="#EC247E"/>
+<use href="#L" transform="translate(150 337) rotate(191) scale(.86)" fill="#EC247E"/>
+<use href="#L" transform="translate(125 330) rotate(219)" fill="#BE1765"/>
+<use href="#L" transform="translate(106 312) rotate(211) scale(.86)" fill="#EC247E"/>
+<use href="#L" transform="translate(85 296) rotate(239)" fill="#EC247E"/>
+<use href="#L" transform="translate(74 273) rotate(231) scale(.86)" fill="#BE1765"/>
+<use href="#L" transform="translate(59 251) rotate(259)" fill="#EC247E"/>
+<use href="#L" transform="translate(56 225) rotate(251) scale(.86)" fill="#EC247E"/>
+<use href="#L" transform="translate(50 200) rotate(279)" fill="#BE1765"/>
+<use href="#L" transform="translate(56 175) rotate(271) scale(.86)" fill="#EC247E"/>
+<use href="#L" transform="translate(59 149) rotate(299)" fill="#EC247E"/>
+<use href="#L" transform="translate(74 127) rotate(291) scale(.86)" fill="#BE1765"/>
+<use href="#L" transform="translate(85 104) rotate(319)" fill="#EC247E"/>
+<use href="#L" transform="translate(106 88) rotate(311) scale(.86)" fill="#EC247E"/>
+<use href="#L" transform="translate(125 70) rotate(339)" fill="#BE1765"/>
+<use href="#L" transform="translate(150 63) rotate(331) scale(.86)" fill="#EC247E"/>
+<use href="#L" transform="translate(174 52) rotate(359)" fill="#EC247E"/>
+<use href="#L" transform="translate(214 89) rotate(-5) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(240 95) rotate(33) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(264 108) rotate(23) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(284 126) rotate(60) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(299 148) rotate(50) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(309 173) rotate(88) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(312 200) rotate(78) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(309 227) rotate(116) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(299 252) rotate(106) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(284 274) rotate(144) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(264 292) rotate(133) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(240 305) rotate(171) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(214 311) rotate(161) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(186 311) rotate(199) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(160 305) rotate(189) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(136 292) rotate(227) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(116 274) rotate(216) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(101 252) rotate(254) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(91 227) rotate(244) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(88 200) rotate(282) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(91 173) rotate(272) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(101 148) rotate(310) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(116 126) rotate(300) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(136 108) rotate(337) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(160 95) rotate(327) scale(.6)" fill="#F3C5C5"/>
+<use href="#L" transform="translate(186 89) rotate(365) scale(.6)" fill="#F3C5C5"/>
+<circle cx="213" cy="71" r="3.8" fill="#191919"/>
+<circle cx="268" cy="89" r="3.8" fill="#191919"/>
+<circle cx="309" cy="129" r="3.8" fill="#191919"/>
+<circle cx="329" cy="184" r="3.8" fill="#191919"/>
+<circle cx="323" cy="241" r="3.8" fill="#191919"/>
+<circle cx="293" cy="291" r="3.8" fill="#191919"/>
+<circle cx="244" cy="322" r="3.8" fill="#191919"/>
+<circle cx="187" cy="329" r="3.8" fill="#191919"/>
+<circle cx="132" cy="311" r="3.8" fill="#191919"/>
+<circle cx="91" cy="271" r="3.8" fill="#191919"/>
+<circle cx="71" cy="216" r="3.8" fill="#191919"/>
+<circle cx="77" cy="159" r="3.8" fill="#191919"/>
+<circle cx="107" cy="109" r="3.8" fill="#191919"/>
+<circle cx="156" cy="78" r="3.8" fill="#191919"/>
+</svg>
 </div>
 </div>
 </body>
