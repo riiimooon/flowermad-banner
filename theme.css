@@ -107,3 +107,9 @@ body.fm-on header:not(.fm-head),body.fm-on .site-header,body.fm-on .header{displ
 .fm-search-box button{background:linear-gradient(135deg,var(--fm-primary),var(--fm-deep));color:#fff;border:0;border-radius:12px;padding:0 20px;font-weight:700;cursor:pointer}
 .fm-search-box .fm-search-x{background:#fde7f1;color:var(--fm-deep);font-size:20px;padding:0 14px}
 .fm-icon{min-width:40px;min-height:40px}
+.fm-sku{font-size:11px;letter-spacing:.04em;color:#9a7282;margin:2px 0 4px;font-weight:500}
+.ec-size .ec-store .grid-product__sku{display:block!important;font-size:11px;letter-spacing:.04em;color:#9a7282;margin:2px 0 4px}
+.fm-sku{display:none!important}
+
+
+
