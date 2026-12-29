@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FlowerMad theme preview</title><link rel="stylesheet" href="theme.css"></head>
+<body>
+<script>window.__fmBase='';</script>
+<!-- Mock Ecwid category grid using documented selectors, to verify 4col/2col, square, Buy Now -->
+<div class="ec-size"><div class="ec-store ec-store__category-page">
+<h2 style="text-align:center;font-family:'Playfair Display',serif">Happy birthday (mock Ecwid grid)</h2>
+<div class="grid__products" id="grid"></div>
+</div></div>
+<script>
+var imgs=['photo-1561181286-d3fee7d55364','photo-1526047932273-341f2a7631f9','photo-1518895949257-7621c3c786d7','photo-1563241527-3004b7be0ffd'];
+var names=['White & Pink Lilies','Red Roses & White Lilies','Blush Romance Bouquet','Premium Pink Box'];
+document.getElementById('grid').innerHTML=names.concat(names).map(function(n,i){
+ return '<div class="grid-product"><div class="grid-product__wrap"><div class="grid-product__wrap-inner">'
+ +'<div class="grid-product__picture"><img src="https://images.unsplash.com/'+imgs[i%4]+'?auto=format&fit=crop&w=800&q=85"></div>'
+ +'<div class="grid-product__title-inner">'+n+'</div><div class="grid-product__sku">SKU 00376</div>'
+ +'<div class="grid-product__price"><span class="grid-product__price-amount"><span class="grid-product__price-value ec-price-item">EGP '+(2100+i*100).toLocaleString()+'</span></span></div>'
+ +'<div class="grid-product__button grid-product__buy-now"><button>شراء الآن</button></div>'
+ +'</div></div></div>';}).join('');
+</script>
+<script src="theme.js"></script>
+</body></html>
