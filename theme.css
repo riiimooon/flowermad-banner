@@ -100,3 +100,10 @@ body.fm-on header:not(.fm-head),body.fm-on .site-header,body.fm-on .header{displ
 .fm-occ-card p{font-weight:600}
 
 
+.fm-search-ov{position:fixed;inset:0;z-index:2000;background:rgba(58,36,48,.55);display:none;align-items:flex-start;justify-content:center;padding:90px 16px 16px}
+.fm-search-ov.open{display:flex}
+.fm-search-box{display:flex;gap:8px;width:min(640px,100%);background:#fff;border-radius:18px;padding:12px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.fm-search-box input{flex:1;border:1px solid #f0c9d8;border-radius:12px;padding:14px 16px;font-size:16px;min-width:0}
+.fm-search-box button{background:linear-gradient(135deg,var(--fm-primary),var(--fm-deep));color:#fff;border:0;border-radius:12px;padding:0 20px;font-weight:700;cursor:pointer}
+.fm-search-box .fm-search-x{background:#fde7f1;color:var(--fm-deep);font-size:20px;padding:0 14px}
+.fm-icon{min-width:40px;min-height:40px}
