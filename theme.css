@@ -95,3 +95,8 @@ body.fm-on header:not(.fm-head),body.fm-on .site-header,body.fm-on .header{displ
 .fm-occ-go{margin-top:auto;font-weight:700}
 @media(max-width:900px){.fm-occ-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.fm-menu-btn{display:block}.fm-nav.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:10px 20px;box-shadow:0 18px 30px rgba(0,0,0,.12);z-index:1000}.fm-nav.open a{padding:12px 0;border-bottom:1px solid #f3d7e0}.fm-head{flex-wrap:wrap}.fm-occ-grid{grid-template-columns:repeat(2,1fr);gap:12px}.fm-occ-card{min-height:160px;padding:20px 14px;border-radius:18px}.fm-occ-ico{font-size:34px}.fm-occ-card h3{font-size:19px}}
+
+.fm-occ-card p,.fm-occ-card h3,.fm-occ-card .fm-occ-go{color:#fff!important;opacity:1!important;text-shadow:0 1px 3px rgba(0,0,0,.45)}
+.fm-occ-card p{font-weight:600}
+
+
